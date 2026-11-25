@@ -1,0 +1,11 @@
+D:\WORK\Personal\Tushi\livestock_app\backend\target\debug\build\futures-core/bbcf4f7da5e996da\out\futures_core-bbcf4f7da5e996da.d: D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\futures-core-0.3.34\src\lib.rs D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\futures-core-0.3.34\src\future.rs D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\futures-core-0.3.34\src\stream.rs D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\futures-core-0.3.34\src\task\mod.rs D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\futures-core-0.3.34\src\task\poll.rs D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\futures-core-0.3.34\src\task\__internal\mod.rs D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\futures-core-0.3.34\src\task\__internal\atomic_waker.rs
+
+D:\WORK\Personal\Tushi\livestock_app\backend\target\debug\build\futures-core/bbcf4f7da5e996da\out\libfutures_core-bbcf4f7da5e996da.rmeta: D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\futures-core-0.3.34\src\lib.rs D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\futures-core-0.3.34\src\future.rs D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\futures-core-0.3.34\src\stream.rs D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\futures-core-0.3.34\src\task\mod.rs D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\futures-core-0.3.34\src\task\poll.rs D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\futures-core-0.3.34\src\task\__internal\mod.rs D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\futures-core-0.3.34\src\task\__internal\atomic_waker.rs
+
+D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\futures-core-0.3.34\src\lib.rs:
+D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\futures-core-0.3.34\src\future.rs:
+D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\futures-core-0.3.34\src\stream.rs:
+D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\futures-core-0.3.34\src\task\mod.rs:
+D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\futures-core-0.3.34\src\task\poll.rs:
+D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\futures-core-0.3.34\src\task\__internal\mod.rs:
+D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\futures-core-0.3.34\src\task\__internal\atomic_waker.rs:

@@ -1,0 +1,12 @@
+D:\WORK\Personal\Tushi\livestock_app\backend\target\debug\build\async-trait/bb02ccd4419f16a3\out\async_trait-bb02ccd4419f16a3.d: D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-trait-0.1.92\src\lib.rs D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-trait-0.1.92\src\args.rs D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-trait-0.1.92\src\bound.rs D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-trait-0.1.92\src\expand.rs D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-trait-0.1.92\src\lifetime.rs D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-trait-0.1.92\src\parse.rs D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-trait-0.1.92\src\receiver.rs D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-trait-0.1.92\src\verbatim.rs
+
+D:\WORK\Personal\Tushi\livestock_app\backend\target\debug\build\async-trait/bb02ccd4419f16a3\out\async_trait-bb02ccd4419f16a3.dll: D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-trait-0.1.92\src\lib.rs D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-trait-0.1.92\src\args.rs D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-trait-0.1.92\src\bound.rs D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-trait-0.1.92\src\expand.rs D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-trait-0.1.92\src\lifetime.rs D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-trait-0.1.92\src\parse.rs D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-trait-0.1.92\src\receiver.rs D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-trait-0.1.92\src\verbatim.rs
+
+D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-trait-0.1.92\src\lib.rs:
+D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-trait-0.1.92\src\args.rs:
+D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-trait-0.1.92\src\bound.rs:
+D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-trait-0.1.92\src\expand.rs:
+D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-trait-0.1.92\src\lifetime.rs:
+D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-trait-0.1.92\src\parse.rs:
+D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-trait-0.1.92\src\receiver.rs:
+D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-trait-0.1.92\src\verbatim.rs:

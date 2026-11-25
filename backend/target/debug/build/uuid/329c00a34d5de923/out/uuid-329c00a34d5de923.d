@@ -1,0 +1,16 @@
+D:\WORK\Personal\Tushi\livestock_app\backend\target\debug\build\uuid/329c00a34d5de923\out\uuid-329c00a34d5de923.d: D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\lib.rs D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\macros.rs D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\builder.rs D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\error.rs D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\non_nil.rs D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\parser.rs D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\fmt.rs D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\timestamp.rs D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\v4.rs D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\rng.rs D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\external.rs D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\external\serde_support.rs
+
+D:\WORK\Personal\Tushi\livestock_app\backend\target\debug\build\uuid/329c00a34d5de923\out\libuuid-329c00a34d5de923.rmeta: D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\lib.rs D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\macros.rs D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\builder.rs D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\error.rs D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\non_nil.rs D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\parser.rs D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\fmt.rs D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\timestamp.rs D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\v4.rs D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\rng.rs D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\external.rs D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\external\serde_support.rs
+
+D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\lib.rs:
+D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\macros.rs:
+D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\builder.rs:
+D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\error.rs:
+D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\non_nil.rs:
+D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\parser.rs:
+D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\fmt.rs:
+D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\timestamp.rs:
+D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\v4.rs:
+D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\rng.rs:
+D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\external.rs:
+D:\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\external\serde_support.rs:
