@@ -44,3 +44,10 @@ android/
 *.tsbuildinfo
 
 app-example
+
+backend/target/
+target/
+
+backend/target/
+target/
+*.lock
